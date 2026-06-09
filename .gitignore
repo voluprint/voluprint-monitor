@@ -1,0 +1,12 @@
+.qt/
+Makefile
+CMakeCache.txt
+cmake_install.cmake
+CMakeFiles/
+app/Makefile
+app/CMakeCache.txt
+app/cmake_install.cmake
+app/voluprint-monitor
+app/CMakeFiles/
+app/voluprint-monitor_autogen/
+app/.qt_plugins/
